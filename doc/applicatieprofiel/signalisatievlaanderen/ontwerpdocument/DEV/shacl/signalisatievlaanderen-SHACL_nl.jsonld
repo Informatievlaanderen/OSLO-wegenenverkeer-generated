@@ -329,7 +329,7 @@
         {
           "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#VariabeleInstantieMetWaardeShape/09b9910c25556782aaecc7a4c636d19c1ffcf8a6",
           "rdfs:seeAlso": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#VariabeleInstantieMetWaarde%3Awaarde",
-          "sh:datatype": "http://www.w3.org/2000/01/rdf-schema#Literal",
+          "sh:class": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcVariabele",
           "sh:description": {
             "nl": "Waarde in de vorm van een datatype."
           },
@@ -338,7 +338,7 @@
           },
           "sh:path": "http://www.w3.org/1999/02/22-rdf-syntax-ns#value",
           "vl:message": {
-            "nl": "De range van waarde moet van het type <http://www.w3.org/2000/01/rdf-schema#Literal> zijn."
+            "nl": "De range van waarde moet van het type <https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcVariabele> zijn."
           },
           "vl:rule": ""
         },
@@ -351,10 +351,10 @@
           "sh:name": {
             "nl": "waarde"
           },
-          "sh:nodekind": "sh:Literal",
+          "sh:nodekind": "sh:BlankNodeOrIRI",
           "sh:path": "http://www.w3.org/1999/02/22-rdf-syntax-ns#value",
           "vl:message": {
-            "nl": "De verwachte waarde voor waarde is een Literal"
+            "nl": "De verwachte waarde voor waarde is een rdfs:Resource (URI of blank node)"
           },
           "vl:rule": ""
         },
@@ -564,13 +564,6 @@
       "sh:targetClass": "http://www.w3.org/2004/02/skos/core#Concept"
     },
     {
-      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#KlAlgMimeTypeShape",
-      "@type": "sh:NodeShape",
-      "sh:closed": false,
-      "sh:property": [],
-      "sh:targetClass": "http://www.w3.org/2004/02/skos/core#Concept"
-    },
-    {
       "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#KlCorrosiebelastingscategorieShape",
       "@type": "sh:NodeShape",
       "sh:closed": false,
@@ -606,14 +599,14 @@
       "sh:targetClass": "http://www.w3.org/2004/02/skos/core#Concept"
     },
     {
-      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#KlVerkeersbordsteunTypeShape",
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#KlOperationeleStatusShape",
       "@type": "sh:NodeShape",
       "sh:closed": false,
       "sh:property": [],
       "sh:targetClass": "http://www.w3.org/2004/02/skos/core#Concept"
     },
     {
-      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#KlOperationeleStatusShape",
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#KlVerkeersbordsteunTypeShape",
       "@type": "sh:NodeShape",
       "sh:closed": false,
       "sh:property": [],
@@ -642,6 +635,13 @@
     },
     {
       "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#KlPositieSoortShape",
+      "@type": "sh:NodeShape",
+      "sh:closed": false,
+      "sh:property": [],
+      "sh:targetClass": "http://www.w3.org/2004/02/skos/core#Concept"
+    },
+    {
+      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#KlAlgMimeTypeShape",
       "@type": "sh:NodeShape",
       "sh:closed": false,
       "sh:property": [],
@@ -949,7 +949,7 @@
           "sh:name": {
             "nl": "motivering"
           },
-          "sh:path": "https://data.vlaanderen.be/ns/besluit/#motivering",
+          "sh:path": "https://data.vlaanderen.be/ns/besluit#motivering",
           "vl:message": {
             "nl": "Minimaal 1 waarden verwacht voor motivering"
           },
@@ -965,7 +965,7 @@
           "sh:name": {
             "nl": "motivering"
           },
-          "sh:path": "https://data.vlaanderen.be/ns/besluit/#motivering",
+          "sh:path": "https://data.vlaanderen.be/ns/besluit#motivering",
           "vl:message": {
             "nl": "Maximaal 1 waarden toegelaten voor motivering"
           },
@@ -981,7 +981,7 @@
             "nl": "motivering"
           },
           "sh:nodekind": "sh:Literal",
-          "sh:path": "https://data.vlaanderen.be/ns/besluit/#motivering",
+          "sh:path": "https://data.vlaanderen.be/ns/besluit#motivering",
           "vl:message": {
             "nl": "De verwachte waarde voor motivering is een Literal"
           },
@@ -997,7 +997,7 @@
           "sh:name": {
             "nl": "motivering"
           },
-          "sh:path": "https://data.vlaanderen.be/ns/besluit/#motivering",
+          "sh:path": "https://data.vlaanderen.be/ns/besluit#motivering",
           "vl:message": {
             "nl": "De range van motivering moet van het type <http://www.w3.org/2001/XMLSchema#string> zijn."
           },
@@ -1967,22 +1967,6 @@
         {
           "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#VerkeerstekenShape/6b5ed8f627d473a83dd0ac5dfd105d923576f6b9",
           "rdfs:seeAlso": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#Verkeersteken%3ARealiseert",
-          "sh:class": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Verkeersbord",
-          "sh:description": {
-            "nl": "Verwijst naar een extern element in een extern vocabularium."
-          },
-          "sh:name": {
-            "nl": "Realiseert"
-          },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Realiseert",
-          "vl:message": {
-            "nl": "De range van Realiseert moet van het type <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Verkeersbord> zijn."
-          },
-          "vl:rule": ""
-        },
-        {
-          "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#VerkeerstekenShape/6b5ed8f627d473a83dd0ac5dfd105d923576f6b9",
-          "rdfs:seeAlso": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#Verkeersteken%3ARealiseert",
           "sh:class": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Markering",
           "sh:description": {
             "nl": "Verwijst naar een extern element in een extern vocabularium."
@@ -1990,9 +1974,25 @@
           "sh:name": {
             "nl": "Realiseert"
           },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Realiseert",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Realiseert",
           "vl:message": {
             "nl": "De range van Realiseert moet van het type <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Markering> zijn."
+          },
+          "vl:rule": ""
+        },
+        {
+          "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#VerkeerstekenShape/6b5ed8f627d473a83dd0ac5dfd105d923576f6b9",
+          "rdfs:seeAlso": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#Verkeersteken%3ARealiseert",
+          "sh:class": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Verkeersbord",
+          "sh:description": {
+            "nl": "Verwijst naar een extern element in een extern vocabularium."
+          },
+          "sh:name": {
+            "nl": "Realiseert"
+          },
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Realiseert",
+          "vl:message": {
+            "nl": "De range van Realiseert moet van het type <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Verkeersbord> zijn."
           },
           "vl:rule": ""
         },
@@ -2006,7 +2006,7 @@
           "sh:name": {
             "nl": "Realiseert"
           },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Realiseert",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Realiseert",
           "vl:message": {
             "nl": "De range van Realiseert moet van het type <https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#GroepMarkering> zijn."
           },
@@ -2022,7 +2022,7 @@
           "sh:name": {
             "nl": "Realiseert"
           },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Realiseert",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Realiseert",
           "vl:message": {
             "nl": "Maximaal 1 waarden toegelaten voor Realiseert"
           },
@@ -2038,7 +2038,7 @@
             "nl": "Realiseert"
           },
           "sh:nodekind": "sh:BlankNodeOrIRI",
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Realiseert",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Realiseert",
           "vl:message": {
             "nl": "De verwachte waarde voor Realiseert is een rdfs:Resource (URI of blank node)"
           },
@@ -2054,7 +2054,7 @@
             "nl": "Realiseert"
           },
           "sh:nodekind": "sh:BlankNodeOrIRI",
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Realiseert",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Realiseert",
           "vl:message": {
             "nl": "De verwachte waarde voor Realiseert is een rdfs:Resource (URI of blank node)"
           },
@@ -2070,7 +2070,7 @@
             "nl": "Realiseert"
           },
           "sh:nodekind": "sh:BlankNodeOrIRI",
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Realiseert",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Realiseert",
           "vl:message": {
             "nl": "De verwachte waarde voor Realiseert is een rdfs:Resource (URI of blank node)"
           },
@@ -3283,7 +3283,7 @@
           "sh:name": {
             "nl": "Hoort bij"
           },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Hoort bij",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Hoort bij",
           "vl:message": {
             "nl": "De range van Hoort bij moet van het type <https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#GroepMarkering> zijn."
           },
@@ -3299,7 +3299,7 @@
           "sh:name": {
             "nl": "Hoort bij"
           },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Hoort bij",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Hoort bij",
           "vl:message": {
             "nl": "De range van Hoort bij moet van het type <https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#GroepDwarseMarkeringEnFiguratie> zijn."
           },
@@ -3315,7 +3315,7 @@
             "nl": "Hoort bij"
           },
           "sh:nodekind": "sh:BlankNodeOrIRI",
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Hoort bij",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Hoort bij",
           "vl:message": {
             "nl": "De verwachte waarde voor Hoort bij is een rdfs:Resource (URI of blank node)"
           },
@@ -3331,7 +3331,7 @@
             "nl": "Hoort bij"
           },
           "sh:nodekind": "sh:BlankNodeOrIRI",
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Hoort bij",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Hoort bij",
           "vl:message": {
             "nl": "De verwachte waarde voor Hoort bij is een rdfs:Resource (URI of blank node)"
           },
@@ -3348,22 +3348,6 @@
         {
           "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#FiguratieMarkeringToegangShape/8f120cad8fcd990b3b239beab82e34601f02f57e",
           "rdfs:seeAlso": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#FiguratieMarkeringToegang%3AHoort%20bij",
-          "sh:class": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#GroepDwarseMarkeringEnFiguratie",
-          "sh:description": {
-            "nl": "De relatie geeft aan dat een onderdeel of collectie behoort bij, deel van of lid van een (andere) groep of collectie is."
-          },
-          "sh:name": {
-            "nl": "Hoort bij"
-          },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Hoort bij",
-          "vl:message": {
-            "nl": "De range van Hoort bij moet van het type <https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#GroepDwarseMarkeringEnFiguratie> zijn."
-          },
-          "vl:rule": ""
-        },
-        {
-          "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#FiguratieMarkeringToegangShape/8f120cad8fcd990b3b239beab82e34601f02f57e",
-          "rdfs:seeAlso": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#FiguratieMarkeringToegang%3AHoort%20bij",
           "sh:class": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#GroepMarkering",
           "sh:description": {
             "nl": "De relatie geeft aan dat een onderdeel of collectie behoort bij, deel van of lid van een (andere) groep of collectie is."
@@ -3371,9 +3355,25 @@
           "sh:name": {
             "nl": "Hoort bij"
           },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Hoort bij",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Hoort bij",
           "vl:message": {
             "nl": "De range van Hoort bij moet van het type <https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#GroepMarkering> zijn."
+          },
+          "vl:rule": ""
+        },
+        {
+          "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#FiguratieMarkeringToegangShape/8f120cad8fcd990b3b239beab82e34601f02f57e",
+          "rdfs:seeAlso": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#FiguratieMarkeringToegang%3AHoort%20bij",
+          "sh:class": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#GroepDwarseMarkeringEnFiguratie",
+          "sh:description": {
+            "nl": "De relatie geeft aan dat een onderdeel of collectie behoort bij, deel van of lid van een (andere) groep of collectie is."
+          },
+          "sh:name": {
+            "nl": "Hoort bij"
+          },
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Hoort bij",
+          "vl:message": {
+            "nl": "De range van Hoort bij moet van het type <https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#GroepDwarseMarkeringEnFiguratie> zijn."
           },
           "vl:rule": ""
         },
@@ -3387,7 +3387,7 @@
             "nl": "Hoort bij"
           },
           "sh:nodekind": "sh:BlankNodeOrIRI",
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Hoort bij",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Hoort bij",
           "vl:message": {
             "nl": "De verwachte waarde voor Hoort bij is een rdfs:Resource (URI of blank node)"
           },
@@ -3403,7 +3403,7 @@
             "nl": "Hoort bij"
           },
           "sh:nodekind": "sh:BlankNodeOrIRI",
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Hoort bij",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Hoort bij",
           "vl:message": {
             "nl": "De verwachte waarde voor Hoort bij is een rdfs:Resource (URI of blank node)"
           },
@@ -4164,7 +4164,7 @@
             "nl": "Bevestiging"
           },
           "sh:nodekind": "sh:BlankNodeOrIRI",
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Bevestiging",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Bevestiging",
           "vl:message": {
             "nl": "De verwachte waarde voor Bevestiging is een rdfs:Resource (URI of blank node)"
           },
@@ -4180,7 +4180,7 @@
             "nl": "Bevestiging"
           },
           "sh:nodekind": "sh:BlankNodeOrIRI",
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Bevestiging",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Bevestiging",
           "vl:message": {
             "nl": "De verwachte waarde voor Bevestiging is een rdfs:Resource (URI of blank node)"
           },
@@ -4196,7 +4196,7 @@
           "sh:name": {
             "nl": "Bevestiging"
           },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Bevestiging",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Bevestiging",
           "vl:message": {
             "nl": "De range van Bevestiging moet van het type <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Draagconstructie> zijn."
           },
@@ -4212,7 +4212,7 @@
           "sh:name": {
             "nl": "Bevestiging"
           },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Bevestiging",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Bevestiging",
           "vl:message": {
             "nl": "De range van Bevestiging moet van het type <https://wegenenverkeer.data.dev-vlaanderen.be/ns/abstracten#Draagconstructie> zijn."
           },
@@ -4933,70 +4933,6 @@
       "sh:closed": false,
       "sh:property": [
         {
-          "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingVKSShape/005a9c9d8d49d425c3062992abb12a5f00c0f089",
-          "rdfs:seeAlso": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingVKS%3Akaartvoorstelling",
-          "sh:description": {
-            "nl": "Grafische weergave van de opstelling in ontwerp met visueel onderscheid op basis van de status van het bord nl: bestaand, gepland of te verwijderen."
-          },
-          "sh:maxCount": "1",
-          "sh:name": {
-            "nl": "kaartvoorstelling"
-          },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AanzichtVerkeersbordopstellingVKS.kaartvoorstelling",
-          "vl:message": {
-            "nl": "Maximaal 1 waarden toegelaten voor kaartvoorstelling"
-          },
-          "vl:rule": ""
-        },
-        {
-          "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingVKSShape/262e92329429281b1886a5b2f9426692a8050919",
-          "rdfs:seeAlso": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingVKS%3Akaartvoorstelling",
-          "sh:description": {
-            "nl": "Grafische weergave van de opstelling in ontwerp met visueel onderscheid op basis van de status van het bord nl: bestaand, gepland of te verwijderen."
-          },
-          "sh:minCount": "1",
-          "sh:name": {
-            "nl": "kaartvoorstelling"
-          },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AanzichtVerkeersbordopstellingVKS.kaartvoorstelling",
-          "vl:message": {
-            "nl": "Minimaal 1 waarden verwacht voor kaartvoorstelling"
-          },
-          "vl:rule": ""
-        },
-        {
-          "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingVKSShape/36e767652db53ee995dcc3b3aaed25fa398b20e0",
-          "rdfs:seeAlso": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingVKS%3Akaartvoorstelling",
-          "sh:class": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcDocument",
-          "sh:description": {
-            "nl": "Grafische weergave van de opstelling in ontwerp met visueel onderscheid op basis van de status van het bord nl: bestaand, gepland of te verwijderen."
-          },
-          "sh:name": {
-            "nl": "kaartvoorstelling"
-          },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AanzichtVerkeersbordopstellingVKS.kaartvoorstelling",
-          "vl:message": {
-            "nl": "De range van kaartvoorstelling moet van het type <https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcDocument> zijn."
-          },
-          "vl:rule": ""
-        },
-        {
-          "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingVKSShape/9e87fcf0759d18fdbd4544b96a08337d2543c541",
-          "rdfs:seeAlso": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingVKS%3Akaartvoorstelling",
-          "sh:description": {
-            "nl": "Grafische weergave van de opstelling in ontwerp met visueel onderscheid op basis van de status van het bord nl: bestaand, gepland of te verwijderen."
-          },
-          "sh:name": {
-            "nl": "kaartvoorstelling"
-          },
-          "sh:nodekind": "sh:BlankNodeOrIRI",
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AanzichtVerkeersbordopstellingVKS.kaartvoorstelling",
-          "vl:message": {
-            "nl": "De verwachte waarde voor kaartvoorstelling is een rdfs:Resource (URI of blank node)"
-          },
-          "vl:rule": ""
-        },
-        {
           "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingVKSShape/424560f6534ad7d1e9315ca5498d9728a3252bb5",
           "rdfs:seeAlso": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingVKS%3Aorientatiehoek",
           "sh:class": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#KwantWrdInRadialen",
@@ -5057,70 +4993,6 @@
           "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AanzichtVerkeersbordopstellingVKS.orientatiehoek",
           "vl:message": {
             "nl": "Minimaal 1 waarden verwacht voor orientatiehoek"
-          },
-          "vl:rule": ""
-        },
-        {
-          "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingVKSShape/12cd3ff6c1a438f170bf95a906c50ccb332c727a",
-          "rdfs:seeAlso": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingVKS%3Atechnische%20voorstelling",
-          "sh:description": {
-            "nl": "Grafische weergave van de opstelling zoals fysiek te zien op het openbaar domein met aanduiding van opstelhoogtes en horizontale verschuivingen."
-          },
-          "sh:minCount": "1",
-          "sh:name": {
-            "nl": "technische voorstelling"
-          },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AanzichtVerkeersbordopstellingVKS.technischeVoorstelling",
-          "vl:message": {
-            "nl": "Minimaal 1 waarden verwacht voor technische voorstelling"
-          },
-          "vl:rule": ""
-        },
-        {
-          "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingVKSShape/5d9864be67e6b6d5ebdef48e4c63b0c35649c07a",
-          "rdfs:seeAlso": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingVKS%3Atechnische%20voorstelling",
-          "sh:description": {
-            "nl": "Grafische weergave van de opstelling zoals fysiek te zien op het openbaar domein met aanduiding van opstelhoogtes en horizontale verschuivingen."
-          },
-          "sh:maxCount": "1",
-          "sh:name": {
-            "nl": "technische voorstelling"
-          },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AanzichtVerkeersbordopstellingVKS.technischeVoorstelling",
-          "vl:message": {
-            "nl": "Maximaal 1 waarden toegelaten voor technische voorstelling"
-          },
-          "vl:rule": ""
-        },
-        {
-          "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingVKSShape/a778809125304ef726686d6e14d870b61d41ea2a",
-          "rdfs:seeAlso": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingVKS%3Atechnische%20voorstelling",
-          "sh:class": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcDocument",
-          "sh:description": {
-            "nl": "Grafische weergave van de opstelling zoals fysiek te zien op het openbaar domein met aanduiding van opstelhoogtes en horizontale verschuivingen."
-          },
-          "sh:name": {
-            "nl": "technische voorstelling"
-          },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AanzichtVerkeersbordopstellingVKS.technischeVoorstelling",
-          "vl:message": {
-            "nl": "De range van technische voorstelling moet van het type <https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcDocument> zijn."
-          },
-          "vl:rule": ""
-        },
-        {
-          "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingVKSShape/e8eee15af8fad7fa4778da39f68c82b91e062a89",
-          "rdfs:seeAlso": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingVKS%3Atechnische%20voorstelling",
-          "sh:description": {
-            "nl": "Grafische weergave van de opstelling zoals fysiek te zien op het openbaar domein met aanduiding van opstelhoogtes en horizontale verschuivingen."
-          },
-          "sh:name": {
-            "nl": "technische voorstelling"
-          },
-          "sh:nodekind": "sh:BlankNodeOrIRI",
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#AanzichtVerkeersbordopstellingVKS.technischeVoorstelling",
-          "vl:message": {
-            "nl": "De verwachte waarde voor technische voorstelling is een rdfs:Resource (URI of blank node)"
           },
           "vl:rule": ""
         }
@@ -9589,78 +9461,6 @@
       "sh:targetClass": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#VKSSteun"
     },
     {
-      "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#VerkeersbordVKSShape",
-      "@type": "sh:NodeShape",
-      "sh:closed": false,
-      "sh:property": [
-        {
-          "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#VerkeersbordVKSShape/005a9c9d8d49d425c3062992abb12a5f00c0f089",
-          "rdfs:seeAlso": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#VerkeersbordVKS%3Akaartvoorstelling",
-          "sh:description": {
-            "nl": "Grafische weergave in ontwerp met visueel onderscheid op basis van de status van het bord nl: bestaand, gepland of te verwijderen."
-          },
-          "sh:maxCount": "1",
-          "sh:name": {
-            "nl": "kaartvoorstelling"
-          },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#VerkeersbordVKS.kaartvoorstelling",
-          "vl:message": {
-            "nl": "Maximaal 1 waarden toegelaten voor kaartvoorstelling"
-          },
-          "vl:rule": ""
-        },
-        {
-          "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#VerkeersbordVKSShape/262e92329429281b1886a5b2f9426692a8050919",
-          "rdfs:seeAlso": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#VerkeersbordVKS%3Akaartvoorstelling",
-          "sh:description": {
-            "nl": "Grafische weergave in ontwerp met visueel onderscheid op basis van de status van het bord nl: bestaand, gepland of te verwijderen."
-          },
-          "sh:minCount": "1",
-          "sh:name": {
-            "nl": "kaartvoorstelling"
-          },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#VerkeersbordVKS.kaartvoorstelling",
-          "vl:message": {
-            "nl": "Minimaal 1 waarden verwacht voor kaartvoorstelling"
-          },
-          "vl:rule": ""
-        },
-        {
-          "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#VerkeersbordVKSShape/36e767652db53ee995dcc3b3aaed25fa398b20e0",
-          "rdfs:seeAlso": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#VerkeersbordVKS%3Akaartvoorstelling",
-          "sh:class": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcDocument",
-          "sh:description": {
-            "nl": "Grafische weergave in ontwerp met visueel onderscheid op basis van de status van het bord nl: bestaand, gepland of te verwijderen."
-          },
-          "sh:name": {
-            "nl": "kaartvoorstelling"
-          },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#VerkeersbordVKS.kaartvoorstelling",
-          "vl:message": {
-            "nl": "De range van kaartvoorstelling moet van het type <https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcDocument> zijn."
-          },
-          "vl:rule": ""
-        },
-        {
-          "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#VerkeersbordVKSShape/9e87fcf0759d18fdbd4544b96a08337d2543c541",
-          "rdfs:seeAlso": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#VerkeersbordVKS%3Akaartvoorstelling",
-          "sh:description": {
-            "nl": "Grafische weergave in ontwerp met visueel onderscheid op basis van de status van het bord nl: bestaand, gepland of te verwijderen."
-          },
-          "sh:name": {
-            "nl": "kaartvoorstelling"
-          },
-          "sh:nodekind": "sh:BlankNodeOrIRI",
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#VerkeersbordVKS.kaartvoorstelling",
-          "vl:message": {
-            "nl": "De verwachte waarde voor kaartvoorstelling is een rdfs:Resource (URI of blank node)"
-          },
-          "vl:rule": ""
-        }
-      ],
-      "sh:targetClass": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#VerkeersbordVKS"
-    },
-    {
       "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#VerkeersbordopstellingVKSShape",
       "@type": "sh:NodeShape",
       "sh:closed": false,
@@ -9970,70 +9770,6 @@
       "sh:closed": false,
       "sh:property": [
         {
-          "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingShape/1eff1a02e00018bd36e68fa4e849b0e7029793d6",
-          "rdfs:seeAlso": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstelling%3Afoto",
-          "sh:class": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcDocument",
-          "sh:description": {
-            "nl": "Een foto van de opstelling zoals die te zien is op het openbaar domein."
-          },
-          "sh:name": {
-            "nl": "foto"
-          },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#AanzichtVerkeersbordopstelling.foto",
-          "vl:message": {
-            "nl": "De range van foto moet van het type <https://wegenenverkeer.data.dev-vlaanderen.be/ns/implementatieelement#DtcDocument> zijn."
-          },
-          "vl:rule": ""
-        },
-        {
-          "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingShape/479ba989f509c2cb9d8d6bd799c76305ea854491",
-          "rdfs:seeAlso": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstelling%3Afoto",
-          "sh:description": {
-            "nl": "Een foto van de opstelling zoals die te zien is op het openbaar domein."
-          },
-          "sh:minCount": "1",
-          "sh:name": {
-            "nl": "foto"
-          },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#AanzichtVerkeersbordopstelling.foto",
-          "vl:message": {
-            "nl": "Minimaal 1 waarden verwacht voor foto"
-          },
-          "vl:rule": ""
-        },
-        {
-          "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingShape/47e10bf4902c9df40641a93fe3e9e7660ec2f1fd",
-          "rdfs:seeAlso": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstelling%3Afoto",
-          "sh:description": {
-            "nl": "Een foto van de opstelling zoals die te zien is op het openbaar domein."
-          },
-          "sh:name": {
-            "nl": "foto"
-          },
-          "sh:nodekind": "sh:BlankNodeOrIRI",
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#AanzichtVerkeersbordopstelling.foto",
-          "vl:message": {
-            "nl": "De verwachte waarde voor foto is een rdfs:Resource (URI of blank node)"
-          },
-          "vl:rule": ""
-        },
-        {
-          "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingShape/ddd222902ad3948c8a952a5dc1810a36a55d24bf",
-          "rdfs:seeAlso": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstelling%3Afoto",
-          "sh:description": {
-            "nl": "Een foto van de opstelling zoals die te zien is op het openbaar domein."
-          },
-          "sh:maxCount": "1",
-          "sh:name": {
-            "nl": "foto"
-          },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#AanzichtVerkeersbordopstelling.foto",
-          "vl:message": {
-            "nl": "Maximaal 1 waarden toegelaten voor foto"
-          },
-          "vl:rule": ""
-        },
-        {
           "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstellingShape/2953bf93fc275a4dc3d4c49f8de64e2f5e104f58",
           "rdfs:seeAlso": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#AanzichtVerkeersbordopstelling%3Ahoek",
           "sh:description": {
@@ -10115,7 +9851,7 @@
           "sh:name": {
             "nl": "Hoort bij"
           },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Hoort bij",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Hoort bij",
           "vl:message": {
             "nl": "De range van Hoort bij moet van het type <https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#GroepMarkering> zijn."
           },
@@ -10131,7 +9867,7 @@
             "nl": "Hoort bij"
           },
           "sh:nodekind": "sh:BlankNodeOrIRI",
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Hoort bij",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Hoort bij",
           "vl:message": {
             "nl": "De verwachte waarde voor Hoort bij is een rdfs:Resource (URI of blank node)"
           },
@@ -10283,7 +10019,7 @@
           "sh:name": {
             "nl": "Hoort bij"
           },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Hoort bij",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Hoort bij",
           "vl:message": {
             "nl": "De range van Hoort bij moet van het type <https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#GroepMarkering> zijn."
           },
@@ -10299,7 +10035,7 @@
             "nl": "Hoort bij"
           },
           "sh:nodekind": "sh:BlankNodeOrIRI",
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Hoort bij",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Hoort bij",
           "vl:message": {
             "nl": "De verwachte waarde voor Hoort bij is een rdfs:Resource (URI of blank node)"
           },
@@ -10387,7 +10123,7 @@
           "sh:name": {
             "nl": "Heeft aanzicht"
           },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Heeft aanzicht",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Heeft aanzicht",
           "vl:message": {
             "nl": "De range van Heeft aanzicht moet van het type <https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#AanzichtVerkeersbordopstelling> zijn."
           },
@@ -10403,7 +10139,7 @@
             "nl": "Heeft aanzicht"
           },
           "sh:nodekind": "sh:BlankNodeOrIRI",
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Heeft aanzicht",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Heeft aanzicht",
           "vl:message": {
             "nl": "De verwachte waarde voor Heeft aanzicht is een rdfs:Resource (URI of blank node)"
           },
@@ -10603,7 +10339,7 @@
       "@type": "sh:NodeShape",
       "sh:closed": false,
       "sh:property": [],
-      "sh:targetClass": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Bevestiging"
+      "sh:targetClass": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Bevestiging"
     },
     {
       "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#DtcBeschermendeLaagShape",
@@ -11908,7 +11644,7 @@
             "nl": "Bevestiging"
           },
           "sh:nodekind": "sh:BlankNodeOrIRI",
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Bevestiging",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Bevestiging",
           "vl:message": {
             "nl": "De verwachte waarde voor Bevestiging is een rdfs:Resource (URI of blank node)"
           },
@@ -11924,7 +11660,7 @@
             "nl": "Bevestiging"
           },
           "sh:nodekind": "sh:BlankNodeOrIRI",
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Bevestiging",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Bevestiging",
           "vl:message": {
             "nl": "De verwachte waarde voor Bevestiging is een rdfs:Resource (URI of blank node)"
           },
@@ -11940,7 +11676,7 @@
           "sh:name": {
             "nl": "Bevestiging"
           },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Bevestiging",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Bevestiging",
           "vl:message": {
             "nl": "De range van Bevestiging moet van het type <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Verkeersbordsteun> zijn."
           },
@@ -11956,7 +11692,7 @@
           "sh:name": {
             "nl": "Bevestiging"
           },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Bevestiging",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Bevestiging",
           "vl:message": {
             "nl": "De range van Bevestiging moet van het type <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Verkeersbordsteun> zijn."
           },
@@ -12354,14 +12090,14 @@
       "@type": "sh:NodeShape",
       "sh:closed": false,
       "sh:property": [],
-      "sh:targetClass": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Heeft aanzicht"
+      "sh:targetClass": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Heeft aanzicht"
     },
     {
       "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#HoortBijShape",
       "@type": "sh:NodeShape",
       "sh:closed": false,
       "sh:property": [],
-      "sh:targetClass": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Hoort bij"
+      "sh:targetClass": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Hoort bij"
     },
     {
       "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#OverlangseMarkeringShape",
@@ -12378,7 +12114,7 @@
           "sh:name": {
             "nl": "Hoort bij"
           },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Hoort bij",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Hoort bij",
           "vl:message": {
             "nl": "De range van Hoort bij moet van het type <https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#GroepMarkering> zijn."
           },
@@ -12394,7 +12130,7 @@
             "nl": "Hoort bij"
           },
           "sh:nodekind": "sh:BlankNodeOrIRI",
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Hoort bij",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Hoort bij",
           "vl:message": {
             "nl": "De verwachte waarde voor Hoort bij is een rdfs:Resource (URI of blank node)"
           },
@@ -12728,7 +12464,7 @@
       "@type": "sh:NodeShape",
       "sh:closed": false,
       "sh:property": [],
-      "sh:targetClass": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Realiseert"
+      "sh:targetClass": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Realiseert"
     },
     {
       "@id": "https://wegenenverkeer.data.dev-vlaanderen.be//doc/applicatieprofiel/signalisatievlaanderen/ontwerpdocument/DEV#RetroreflecterendVerkeersbordShape",
@@ -12745,7 +12481,7 @@
           "sh:name": {
             "nl": "Hoort bij"
           },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Hoort bij",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Hoort bij",
           "vl:message": {
             "nl": "De range van Hoort bij moet van het type <https://wegenenverkeer.data.dev-vlaanderen.be/ns/installatie#AanzichtVerkeersbordopstelling> zijn."
           },
@@ -12761,7 +12497,7 @@
             "nl": "Hoort bij"
           },
           "sh:nodekind": "sh:BlankNodeOrIRI",
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Hoort bij",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Hoort bij",
           "vl:message": {
             "nl": "De verwachte waarde voor Hoort bij is een rdfs:Resource (URI of blank node)"
           },
@@ -12977,7 +12713,7 @@
             "nl": "Bevestiging"
           },
           "sh:nodekind": "sh:BlankNodeOrIRI",
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Bevestiging",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Bevestiging",
           "vl:message": {
             "nl": "De verwachte waarde voor Bevestiging is een rdfs:Resource (URI of blank node)"
           },
@@ -12993,7 +12729,7 @@
             "nl": "Bevestiging"
           },
           "sh:nodekind": "sh:BlankNodeOrIRI",
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Bevestiging",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Bevestiging",
           "vl:message": {
             "nl": "De verwachte waarde voor Bevestiging is een rdfs:Resource (URI of blank node)"
           },
@@ -13009,7 +12745,7 @@
           "sh:name": {
             "nl": "Bevestiging"
           },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Bevestiging",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Bevestiging",
           "vl:message": {
             "nl": "De range van Bevestiging moet van het type <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#RetroreflecterendVerkeersbord> zijn."
           },
@@ -13025,7 +12761,7 @@
           "sh:name": {
             "nl": "Bevestiging"
           },
-          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/doc/implementatiemodel/signalisatie-vlaanderen/#Bevestiging",
+          "sh:path": "https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#Bevestiging",
           "vl:message": {
             "nl": "De range van Bevestiging moet van het type <https://wegenenverkeer.data.dev-vlaanderen.be/ns/onderdeel#RetroreflecterendVerkeersbord> zijn."
           },

@@ -1525,13 +1525,16 @@
     "prev": ""
   },
   "publication-state": "https://data.vlaanderen.be/doc/concept/StandaardStatus/KandidaatStandaard",
-  "publication-date": "16-09-2026",
+  "publication-date": "15-12-2026",
   "classes": [
     {
       "@id": "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMDBStatus",
       "@type": "http://www.w3.org/2002/07/owl#Class",
       "definition": {
         "nl": "Voegt een attribuut toe aan de subklasse dat aangeeft of de asset zichtbaar is in de databank of (zacht) verwijderd is."
+      },
+      "usage": {
+        "nl": "Gebruik false om een foutieve of dubbele registratie zacht te verwijderen. Leg de fysieke verwijdering van een correct geregistreerd asset vast via AIM-toestand en behoud isActief op true."
       },
       "parents": []
     },
@@ -1606,7 +1609,7 @@
         "nl": "Een bestand (document,afbeelding,...) dat behoort tot 1 of meerdere assets."
       },
       "usage": {
-        "nl": "Klasse uit gebruik sinds versie 2.13.0-RC2"
+        "nl": "Klasse uit gebruik sinds versie 2.13.0-RC2."
       },
       "parents": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/abstracten#AbstracteAanvullendeGeometrie"
@@ -1623,8 +1626,8 @@
       },
       "parents": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMVersie",
-        "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMToestand",
-        "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMDBStatus"
+        "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMDBStatus",
+        "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMToestand"
       ]
     },
     {
@@ -1833,7 +1836,7 @@
       "@id": "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcKwaliteitscertifcaat",
       "@type": "http://www.w3.org/2002/07/owl#Class",
       "definition": {
-        "nl": "Complex datatype voor een rapport waarin vastgelegd wordt dat een apparaat of installatie voldoet aan vooropgestelde kwaliteitseisen. Kan vereist zijn voor de tegenstelbaarheid van het gebruik van het toestel of de installatie in kwestie"
+        "nl": "Complex datatype voor een rapport waarin vastgelegd wordt dat een apparaat of installatie voldoet aan vooropgestelde kwaliteitseisen. Kan vereist zijn voor de tegenstelbaarheid van het gebruik van het toestel of de installatie in kwestie."
       },
       "parents": []
     },
@@ -1865,7 +1868,7 @@
       "@id": "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcTechnischDocument",
       "@type": "http://www.w3.org/2002/07/owl#Class",
       "definition": {
-        "nl": "Complex datatype om een of meerdere technische documenten aan te koppelen aan de assets"
+        "nl": "Complex datatype om een of meerdere technische documenten aan te koppelen aan de assets."
       },
       "parents": []
     },
@@ -2312,6 +2315,14 @@
       "parents": []
     },
     {
+      "@id": "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInRadialen",
+      "@type": "http://www.w3.org/2002/07/owl#Class",
+      "definition": {
+        "nl": "Een kwantitatieve waarde dat een getal uitdrukt in radialen."
+      },
+      "parents": []
+    },
+    {
       "@id": "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInSeconde",
       "@type": "http://www.w3.org/2002/07/owl#Class",
       "definition": {
@@ -2524,20 +2535,6 @@
     },
     {
       "name": {
-        "nl": "Datakabel materiaal"
-      },
-      "@id": "http://www.w3.org/2004/02/skos/core#Concept",
-      "@type": "rdfs:Class"
-    },
-    {
-      "name": {
-        "nl": "Telecommunications subthema"
-      },
-      "@id": "http://www.w3.org/2004/02/skos/core#Concept",
-      "@type": "rdfs:Class"
-    },
-    {
-      "name": {
         "nl": "Bijlage type"
       },
       "@id": "http://www.w3.org/2004/02/skos/core#Concept",
@@ -2560,13 +2557,6 @@
     {
       "name": {
         "nl": "Electricity subthema"
-      },
-      "@id": "http://www.w3.org/2004/02/skos/core#Concept",
-      "@type": "rdfs:Class"
-    },
-    {
-      "name": {
-        "nl": "Pipe container type"
       },
       "@id": "http://www.w3.org/2004/02/skos/core#Concept",
       "@type": "rdfs:Class"
@@ -2601,14 +2591,21 @@
     },
     {
       "name": {
-        "nl": "Duurzaamheidsklasse van hout"
+        "nl": "Pipe container type"
       },
       "@id": "http://www.w3.org/2004/02/skos/core#Concept",
       "@type": "rdfs:Class"
     },
     {
       "name": {
-        "nl": "Walsmethode"
+        "nl": "Datakabel materiaal"
+      },
+      "@id": "http://www.w3.org/2004/02/skos/core#Concept",
+      "@type": "rdfs:Class"
+    },
+    {
+      "name": {
+        "nl": "Telecommunications subthema"
       },
       "@id": "http://www.w3.org/2004/02/skos/core#Concept",
       "@type": "rdfs:Class"
@@ -2636,14 +2633,28 @@
     },
     {
       "name": {
-        "nl": "Gebruiksdomein"
+        "nl": "Schoorhoek"
       },
       "@id": "http://www.w3.org/2004/02/skos/core#Concept",
       "@type": "rdfs:Class"
     },
     {
       "name": {
-        "nl": "Schoorhoek"
+        "nl": "Duurzaamheidsklasse van hout"
+      },
+      "@id": "http://www.w3.org/2004/02/skos/core#Concept",
+      "@type": "rdfs:Class"
+    },
+    {
+      "name": {
+        "nl": "Walsmethode"
+      },
+      "@id": "http://www.w3.org/2004/02/skos/core#Concept",
+      "@type": "rdfs:Class"
+    },
+    {
+      "name": {
+        "nl": "Gebruiksdomein"
       },
       "@id": "http://www.w3.org/2004/02/skos/core#Concept",
       "@type": "rdfs:Class"
@@ -3004,7 +3015,7 @@
       "@id": "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#NaampadObject.naampad",
       "@type": "http://www.w3.org/2002/07/owl#DatatypeProperty",
       "definition": {
-        "nl": "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra)."
+        "nl": "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra)."
       },
       "usage": {
         "nl": "Dient consistent te zijn met de naam."
@@ -3038,7 +3049,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in milliampere per uur."
       },
       "usage": {
-        "nl": "\"mAh\"^^cdt:ucumunit"
+        "nl": "Eenheid \"mAh\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInmAh"
@@ -3069,7 +3080,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in kiloWattUur."
       },
       "usage": {
-        "nl": "\"kWh\"^^cdt:ucumunit"
+        "nl": "Eenheid \"kWh\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInkWh"
@@ -3100,7 +3111,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in kVARh."
       },
       "usage": {
-        "nl": "\"kVARh\"^^cdt:ucumunit"
+        "nl": "Eenheid \"kVARh\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInkVARh"
@@ -3131,7 +3142,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in Watt."
       },
       "usage": {
-        "nl": "\"W\"^^cdt:ucumunit"
+        "nl": "Eenheid \"W\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInWatt"
@@ -3162,7 +3173,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in VoltAmpere."
       },
       "usage": {
-        "nl": "\"VA\"^^cdt:ucumunit"
+        "nl": "Eenheid \"VA\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInVoltAmpere"
@@ -3193,7 +3204,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in Volt."
       },
       "usage": {
-        "nl": "\"V\"^^cdt:ucumunit"
+        "nl": "Eenheid \"V\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInVolt"
@@ -3224,7 +3235,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in vierkante milimeter."
       },
       "usage": {
-        "nl": "\"mm4\"^^cdt:ucumunit"
+        "nl": "Eenheid \"mm2\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInVierkanteMillimeter"
@@ -3255,7 +3266,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in vierkante meter."
       },
       "usage": {
-        "nl": "\"m2\"^^cdt:ucumunit"
+        "nl": "Eenheid \"m2\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInVierkanteMeter"
@@ -3286,7 +3297,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in uur."
       },
       "usage": {
-        "nl": "\"h\"^^cdt:ucumunit"
+        "nl": "Eenheid \"h\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInUur"
@@ -3317,7 +3328,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in ton."
       },
       "usage": {
-        "nl": "\"t\"^^cdt:ucumunit"
+        "nl": "Eenheid \"t\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInTon"
@@ -3348,10 +3359,38 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in seconde."
       },
       "usage": {
-        "nl": "\"s\"^^cdt:ucumunit"
+        "nl": "Eenheid \"s\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInSeconde"
+      ],
+      "range": [
+        "http://www.w3.org/2000/01/rdf-schema#Literal"
+      ],
+      "generalization": []
+    },
+    {
+      "@id": "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInRadialen.waarde",
+      "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "definition": {
+        "nl": "Bevat een getal die bij het datatype hoort."
+      },
+      "domain": [
+        "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInRadialen"
+      ],
+      "range": [
+        "http://www.w3.org/2001/XMLSchema#decimal"
+      ],
+      "generalization": []
+    },
+    {
+      "@id": "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInRadialen.standaardEenheid",
+      "@type": "http://www.w3.org/2002/07/owl#DatatypeProperty",
+      "definition": {
+        "nl": "De standaard eenheid bij dit datatype is uitgedrukt in radialen."
+      },
+      "domain": [
+        "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInRadialen"
       ],
       "range": [
         "http://www.w3.org/2000/01/rdf-schema#Literal"
@@ -3379,7 +3418,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in rotaties per minuut."
       },
       "usage": {
-        "nl": "\"rpm\"^^cdt:ucumunit"
+        "nl": "Eenheid \"rpm\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInRPM"
@@ -3410,7 +3449,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in promille."
       },
       "usage": {
-        "nl": "\"\"^^cdt:ucumunit"
+        "nl": "Eenheid \"\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInPromille"
@@ -3441,7 +3480,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in procent."
       },
       "usage": {
-        "nl": "\"%\"^^cdt:ucumunit"
+        "nl": "Eenheid \"%\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInProcent"
@@ -3472,7 +3511,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in ohm."
       },
       "usage": {
-        "nl": "\"Ohm\"^^cdt:ucumunit"
+        "nl": "Eenheid \"Ohm\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInOhm"
@@ -3503,7 +3542,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in minuten."
       },
       "usage": {
-        "nl": "\"min\"^^cdt:ucumunit"
+        "nl": "Eenheid \"min\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMinuut"
@@ -3534,7 +3573,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in millimeter."
       },
       "usage": {
-        "nl": "\"mm\"^^cdt:ucumunit"
+        "nl": "Eenheid \"mm\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMillimeter"
@@ -3565,7 +3604,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in milliAmpere."
       },
       "usage": {
-        "nl": "\"mA\"^^cdt:ucumunit"
+        "nl": "Eenheid \"mA\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMilliAmpere"
@@ -3596,7 +3635,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in µg/kg."
       },
       "usage": {
-        "nl": "\"µg/kg\"^^cdt:ucumunit"
+        "nl": "Eenheid \"µg/kg\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMicrogramPerKilogram"
@@ -3627,7 +3666,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in meter."
       },
       "usage": {
-        "nl": "\"m\"^^cdt:ucumunit"
+        "nl": "Eenheid \"m\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMeterTAW"
@@ -3655,10 +3694,10 @@
       "@id": "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMeterPerSeconde.standaardEenheid",
       "@type": "http://www.w3.org/2002/07/owl#DatatypeProperty",
       "definition": {
-        "nl": "De standaard eenheid bij dit datatype is uitgedrukt in in kg per kubieke meter"
+        "nl": "De standaard eenheid bij dit datatype is uitgedrukt in in kg per kubieke meter."
       },
       "usage": {
-        "nl": "\"kg/m3\"^^cdt:ucumunit"
+        "nl": "Eenheid \"kg/m3\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMeterPerSeconde"
@@ -3689,7 +3728,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in meter."
       },
       "usage": {
-        "nl": "\"m\"^^cdt:ucumunit"
+        "nl": "Eenheid \"m\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMeter"
@@ -3719,6 +3758,9 @@
       "definition": {
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in megajoule."
       },
+      "usage": {
+        "nl": "Eenheid \"MJ\"^^cdt:ucumunit."
+      },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMegajoule"
       ],
@@ -3746,6 +3788,9 @@
       "@type": "http://www.w3.org/2002/07/owl#DatatypeProperty",
       "definition": {
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in megahertz."
+      },
+      "usage": {
+        "nl": "Eenheid \"MHz\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMegahertz"
@@ -3776,7 +3821,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in mega pascal."
       },
       "usage": {
-        "nl": "\"MPa\"^^cdt:ucumunit"
+        "nl": "Eenheid \"MPa\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMegaPascal"
@@ -3807,7 +3852,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in maand."
       },
       "usage": {
-        "nl": "\"mo\"^^cdt:ucumunit"
+        "nl": "Eenheid \"mo\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMaand"
@@ -3838,7 +3883,7 @@
         "nl": "De staandaard eenheid bij dit datatype is uitgedrukt in liter per minuut."
       },
       "usage": {
-        "nl": "\"l/min\"^^cdt:ucumunit"
+        "nl": "Eenheid \"l/min\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInLiterPerMinuut"
@@ -3869,7 +3914,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in liter."
       },
       "usage": {
-        "nl": "\"L\"^^cdt:ucumunit"
+        "nl": "Eenheid \"L\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInLiter"
@@ -3900,7 +3945,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in kubieke meter."
       },
       "usage": {
-        "nl": "\"m3\"^^cdt:ucumunit"
+        "nl": "Eenheid \"m3\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKubiekeMeterPerUur"
@@ -3931,7 +3976,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in kubieke meter per seconde."
       },
       "usage": {
-        "nl": "\"m3/s\"^^cdt:ucumunit"
+        "nl": "Eenheid \"m3/s\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKubiekeMeterPerSeconde"
@@ -3962,7 +4007,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in kubieke meter."
       },
       "usage": {
-        "nl": "\"m3\"^^cdt:ucumunit"
+        "nl": "Eenheid \"m3\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKubiekeMeter"
@@ -3993,7 +4038,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in kubieke centimeter per meter."
       },
       "usage": {
-        "nl": "\"cm3/m\"^^cdt:ucumunit"
+        "nl": "Eenheid \"cm3/m\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKubiekeCentimeterPerMeter"
@@ -4024,7 +4069,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in kubieke centimeter."
       },
       "usage": {
-        "nl": "\"cm3\"^^cdt:ucumunit"
+        "nl": "Eenheid \"cm3\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKubiekeCentimeter"
@@ -4053,6 +4098,9 @@
       "@type": "http://www.w3.org/2002/07/owl#DatatypeProperty",
       "definition": {
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in kilogram per lopende meter."
+      },
+      "usage": {
+        "nl": "Eenheid \"kg/m\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKilogramPerMeter"
@@ -4083,7 +4131,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in kilogram per kubieke meter."
       },
       "usage": {
-        "nl": "\"kg/m3\"^^cdt:ucumunit"
+        "nl": "Eenheid \"kg/m3\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKilogramPerKubiekeMeter"
@@ -4114,7 +4162,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in kilogram."
       },
       "usage": {
-        "nl": "\"kg\"^^cdt:ucumunit"
+        "nl": "Eenheid \"kg\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKilogram"
@@ -4145,7 +4193,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in kilowatt."
       },
       "usage": {
-        "nl": "\"kW\"^^cdt:ucumunit"
+        "nl": "Eenheid \"kW\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKiloWatt"
@@ -4176,7 +4224,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in kiloVoltAmpere."
       },
       "usage": {
-        "nl": "\"kVA*\"^^cdt:ucumunit"
+        "nl": "Eenheid \"kVA*\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKiloVoltAmpere"
@@ -4207,7 +4255,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in kilovolt."
       },
       "usage": {
-        "nl": "\"kV\"^^cdt:ucumunit"
+        "nl": "Eenheid \"kV\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKiloVolt"
@@ -4238,7 +4286,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in KiloNewton per vierkante meter."
       },
       "usage": {
-        "nl": "\"kN/m2\"^^cdt:ucumunit"
+        "nl": "Eenheid \"kN/m2\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKiloNewtonPerVierkanteMeter"
@@ -4269,7 +4317,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in kiloNewton per meter."
       },
       "usage": {
-        "nl": "\"kN/m\"^^cdt:ucumunit"
+        "nl": "Eenheid \"kN/m\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKiloNewtonPerMeter"
@@ -4300,7 +4348,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in kiloNewton."
       },
       "usage": {
-        "nl": "\"kN\"^^cdt:ucumunit"
+        "nl": "Eenheid \"kN\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKiloNewton"
@@ -4329,6 +4377,9 @@
       "@type": "http://www.w3.org/2002/07/owl#DatatypeProperty",
       "definition": {
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in kiloampère."
+      },
+      "usage": {
+        "nl": "Eenheid \"kA\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKiloAmpere"
@@ -4359,7 +4410,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in Kelvin."
       },
       "usage": {
-        "nl": "\"K\"^^cdt:ucumunit"
+        "nl": "Eenheid \"K\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKelvin"
@@ -4390,7 +4441,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in jaar."
       },
       "usage": {
-        "nl": "\"a\"^^cdt:ucumunit"
+        "nl": "Eenheid \"a\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInJaar"
@@ -4421,7 +4472,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in inch als internationale eenheid (eengemaakte Britse en Amerikaanse systeem)."
       },
       "usage": {
-        "nl": "\"[in_i]\"^^cdt:ucumunit"
+        "nl": "Eenheid \"[in_i]\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInInch"
@@ -4452,7 +4503,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in hertz."
       },
       "usage": {
-        "nl": "\"s\"^^cdt:ucumunit"
+        "nl": "Eenheid \"s\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInHerz"
@@ -4483,7 +4534,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in gigabyte."
       },
       "usage": {
-        "nl": "\"GBy\"^^cdt:ucumunit"
+        "nl": "Eenheid \"GBy\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInGigabyte"
@@ -4514,7 +4565,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in Euro."
       },
       "usage": {
-        "nl": "\"{Euro}\"^^cdt:ucumunit"
+        "nl": "Eenheid \"{Euro}\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInEuro"
@@ -4545,7 +4596,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in decimale graden."
       },
       "usage": {
-        "nl": "\"deg\"^^cdt:ucumunit"
+        "nl": "Eenheid \"deg\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInDecimaleGraden"
@@ -4576,7 +4627,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in centimeter."
       },
       "usage": {
-        "nl": "\"cm\"^^cdt:ucumunit"
+        "nl": "Eenheid \"cm\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInCentimeter"
@@ -4607,7 +4658,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in celsius."
       },
       "usage": {
-        "nl": "\"Cel\"^^cdt:ucumunit"
+        "nl": "Eenheid \"Cel\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInCelsius"
@@ -4638,7 +4689,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in bar."
       },
       "usage": {
-        "nl": "\"bar\"^^cdt:ucumunit"
+        "nl": "Eenheid \"bar\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInBar"
@@ -4669,7 +4720,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in ampere uur."
       },
       "usage": {
-        "nl": "\"Ah\"^^cdt:ucumunit"
+        "nl": "Eenheid \"Ah\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInAmpereUur"
@@ -4700,7 +4751,7 @@
         "nl": "De standaard eenheid bij dit datatype is uitgedrukt in ampere."
       },
       "usage": {
-        "nl": "\"A\"^^cdt:ucumunit"
+        "nl": "Eenheid \"A\"^^cdt:ucumunit."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInAmpere"
@@ -4857,7 +4908,7 @@
         "nl": "Beschrijft een kleur volgens het RAL classificatiesysteem."
       },
       "usage": {
-        "nl": "De waarde moet voldoen aan volgende regex: [1-9]\\d{3}"
+        "nl": "De waarde moet voldoen aan volgende regex: [1-9]\\d{3}."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DteKleurRAL"
@@ -4874,7 +4925,7 @@
         "nl": "De string die het IPv4 adres representeert."
       },
       "usage": {
-        "nl": "Het formaat is een decimale notatie bv. 91.198.174.232"
+        "nl": "Het formaat is een decimale notatie bijvoorbeeld 91.198.174.232."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DteIPv4Adres"
@@ -4902,13 +4953,30 @@
       "@id": "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcToegangsprocedureToegangstijden.opmerking",
       "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
       "definition": {
-        "nl": "Opmerking bij de toegangstijden van een object (bijv. kantooruren tussen 9 en 17u.)"
+        "nl": "Opmerking bij de toegangstijden van een object (bijv. kantooruren tussen 9 en 17u.)."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcToegangsprocedureToegangstijden"
       ],
       "range": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DteTekstblok"
+      ],
+      "generalization": []
+    },
+    {
+      "@id": "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcToegangsprocedureBijlage.website",
+      "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "definition": {
+        "nl": "Website URL die als bijlage bij de toegangsprocedure gevoegd kan worden."
+      },
+      "usage": {
+        "nl": "Zie http://xmlns.com/foaf/0.1/page."
+      },
+      "domain": [
+        "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcToegangsprocedureBijlage"
+      ],
+      "range": [
+        "http://www.w3.org/2001/XMLSchema#anyURI"
       ],
       "generalization": []
     },
@@ -5633,7 +5701,7 @@
       "@id": "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcBetonspecificaties.toeslagmiddelen",
       "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
       "definition": {
-        "nl": "Materialen die aan het beton worden toegevoegd om vb.: een beter geheel te maken, holle ruimten te vullen waardoor de sterkte toeneemt, ruimten met minder massa te creëren,... Dit kunnen er meerdere zijn."
+        "nl": "Materialen die aan het beton worden toegevoegd om een beter geheel te maken, holle ruimten te vullen waardoor de sterkte toeneemt, ruimten met minder massa te creëren,... Dit kunnen er meerdere zijn."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcBetonspecificaties"
@@ -5664,7 +5732,7 @@
         "nl": "De technische fiche van het beton. Deze moet volgende eigenschappen bevatten: de norm waaraan het beton voldoet, de sterkteklasse, de duurzaamheid (bestaande uit het gebruiksdomein en de omgevingsklasse(n)), de consistentieklasse, de nominale grootste korrelafmeting,..."
       },
       "usage": {
-        "nl": "Attribuut uit gebruik sinds versie 2.5.0-RC1"
+        "nl": "Attribuut uit gebruik sinds versie 2.5.0-RC1."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcBetonspecificaties"
@@ -5860,7 +5928,7 @@
       "@id": "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcBeschermendeLaag.beschermlaag",
       "@type": "http://www.w3.org/2002/07/owl#ObjectProperty",
       "definition": {
-        "nl": "Type bescherming van de constructie of steun, bv. geschilderd of gegalvaniseerd."
+        "nl": "Type bescherming van de constructie of steun, bijvoorbeeld geschilderd of gegalvaniseerd."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcBeschermendeLaag"
@@ -6294,7 +6362,7 @@
       "@id": "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcAdres.huisnummer",
       "@type": "http://www.w3.org/2002/07/owl#DatatypeProperty",
       "definition": {
-        "nl": "Een nummer dat door de gemeente aan bv. een huis wordt toegekend."
+        "nl": "Een nummer dat door de gemeente aan bijvoorbeeld een huis wordt toegekend."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcAdres"
@@ -6426,7 +6494,7 @@
         "nl": "De typering of categorie van de bijlage."
       },
       "usage": {
-        "nl": "Klasse uit gebruik sinds versie 2.13.0-RC2"
+        "nl": "Klasse uit gebruik sinds versie 2.13.0-RC2."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#Bijlage"
@@ -6552,7 +6620,7 @@
       "@id": "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMObject.datumOprichtingObject",
       "@type": "http://www.w3.org/2002/07/owl#DatatypeProperty",
       "definition": {
-        "nl": "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg."
+        "nl": "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMObject"
@@ -6569,7 +6637,7 @@
         "nl": "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt."
       },
       "usage": {
-        "nl": "Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek."
+        "nl": "Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMObject"
@@ -6597,7 +6665,7 @@
       "@id": "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMNaamObject.naam",
       "@type": "http://www.w3.org/2002/07/owl#DatatypeProperty",
       "definition": {
-        "nl": "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt."
+        "nl": "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt."
       },
       "usage": {
         "nl": "Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is."
@@ -6614,7 +6682,7 @@
       "@id": "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMDBStatus.isActief",
       "@type": "http://www.w3.org/2002/07/owl#DatatypeProperty",
       "definition": {
-        "nl": "Geeft aan of het object actief kan gebruikt worden of (zacht) verwijderd is uit het asset beheer systeem."
+        "nl": "Geeft aan of de registratie van het asset geldig is (true) of (zacht) verwijderd is uit het assetbeheersysteem (false). Een geldige registratie blijft true, ook wanneer het asset fysiek van het terrein is verwijderd."
       },
       "domain": [
         "https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMDBStatus"
@@ -6628,23 +6696,37 @@
   "externalproperties": [
     {
       "name": {
-        "nl": "openingstijd"
-      },
-      "@id": "https://schema.org/opens",
-      "@type": "rdf:Property"
-    },
-    {
-      "name": {
         "nl": "weekdag"
       },
-      "@id": "https://schema.org/dayOfWeek",
+      "@id": "https://schema.org/OpeningHoursSpecification.weekdag",
       "@type": "rdf:Property"
     },
     {
       "name": {
         "nl": "sluitingstijd"
       },
-      "@id": "https://schema.org/closes",
+      "@id": "https://schema.org/OpeningHoursSpecification.sluitingstijd",
+      "@type": "rdf:Property"
+    },
+    {
+      "name": {
+        "nl": "openingstijd"
+      },
+      "@id": "https://schema.org/OpeningHoursSpecification.openingstijd",
+      "@type": "rdf:Property"
+    },
+    {
+      "name": {
+        "nl": "website"
+      },
+      "@id": "https://schema.org/ContactPoint.website",
+      "@type": "rdf:Property"
+    },
+    {
+      "name": {
+        "nl": "telefoon"
+      },
+      "@id": "https://schema.org/ContactPoint.telefoon",
       "@type": "rdf:Property"
     },
     {
@@ -6656,58 +6738,37 @@
     },
     {
       "name": {
-        "nl": "website URL"
-      },
-      "@id": "http://xmlns.com/foaf/0.1/page",
-      "@type": "rdf:Property"
-    },
-    {
-      "name": {
-        "nl": "website"
-      },
-      "@id": "http://xmlns.com/foaf/0.1/page",
-      "@type": "rdf:Property"
-    },
-    {
-      "name": {
-        "nl": "contactnaam"
-      },
-      "@id": "http://xmlns.com/foaf/0.1/name",
-      "@type": "rdf:Property"
-    },
-    {
-      "name": {
-        "nl": "adres"
-      },
-      "@id": "http://www.w3.org/ns/locn#address",
-      "@type": "rdf:Property"
-    },
-    {
-      "name": {
-        "nl": "telefoon"
-      },
-      "@id": "http://schema.org/telephone",
-      "@type": "rdf:Property"
-    },
-    {
-      "name": {
-        "nl": "beschikbaarheid"
-      },
-      "@id": "http://schema.org/hoursAvailable",
-      "@type": "rdf:Property"
-    },
-    {
-      "name": {
         "nl": "fax"
       },
-      "@id": "http://schema.org/faxNumber",
+      "@id": "https://schema.org/ContactPoint.fax",
       "@type": "rdf:Property"
     },
     {
       "name": {
         "nl": "email"
       },
-      "@id": "http://schema.org/email",
+      "@id": "https://schema.org/ContactPoint.email",
+      "@type": "rdf:Property"
+    },
+    {
+      "name": {
+        "nl": "contactnaam"
+      },
+      "@id": "https://schema.org/ContactPoint.contactnaam",
+      "@type": "rdf:Property"
+    },
+    {
+      "name": {
+        "nl": "beschikbaarheid"
+      },
+      "@id": "https://schema.org/ContactPoint.beschikbaarheid",
+      "@type": "rdf:Property"
+    },
+    {
+      "name": {
+        "nl": "adres"
+      },
+      "@id": "https://schema.org/ContactPoint.adres",
       "@type": "rdf:Property"
     },
     {

@@ -16,24 +16,24 @@ skos:Concept a rdfs:Class;
     "Toegangsprocedure aandachtspunt"@nl,
     "Type badge"@nl,
     "Type sleutel"@nl,
-    "Datakabel materiaal"@nl,
-    "Telecommunications subthema"@nl,
     "Bijlage type"@nl,
     "Electricity appurtenance type"@nl,
     "Telecommunications appurtenance type"@nl,
     "Electricity subthema"@nl,
-    "Pipe container type"@nl,
     "Corrosiebelastingscategorie"@nl,
     "Krimpvoegvulling"@nl,
     "Toegangsprocedure toegangstijden"@nl,
     "Betonomgevingsklasse"@nl,
-    "Duurzaamheidsklasse van hout"@nl,
-    "Walsmethode"@nl,
+    "Pipe container type"@nl,
+    "Datakabel materiaal"@nl,
+    "Telecommunications subthema"@nl,
     "Betonsterkteklasse"@nl,
     "Toegankelijkheid"@nl,
     "Mimetype"@nl,
-    "Gebruiksdomein"@nl,
     "Schoorhoek"@nl,
+    "Duurzaamheidsklasse van hout"@nl,
+    "Walsmethode"@nl,
+    "Gebruiksdomein"@nl,
     "Toeslagmiddel beton"@nl,
     "Provincie"@nl,
     "Gemeente"@nl,
@@ -54,14 +54,14 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:label "Openingsurenspecificatie"@nl .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMDBStatus.isActief> a owl:DatatypeProperty;
-  rdfs:comment "Geeft aan of het object actief kan gebruikt worden of (zacht) verwijderd is uit het asset beheer systeem."@nl;
+  rdfs:comment "Geeft aan of de registratie van het asset geldig is (true) of (zacht) verwijderd is uit het assetbeheersysteem (false). Een geldige registratie blijft true, ook wanneer het asset fysiek van het terrein is verwijderd."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMDBStatus>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
   rdfs:range xsd:boolean .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMNaamObject.naam> a owl:DatatypeProperty;
   <http://purl.org/vocab/vann/usageNote> "Dient leeg of consistent te zijn met het naampad indien het naampad attribuut aanwezig en gekend is."@nl;
-  rdfs:comment "De mensleesbare naam van een asset zoals dit bv. ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bv. bij een waterloop dan wordt deze gebruikt."@nl;
+  rdfs:comment "De mensleesbare naam van een asset zoals dit bijvoorbeeld ook terug te vinden is op een etiket op het object zelf. De assetbeheerder kent deze naam toe of geeft de opdracht om deze toe te kennen. Indien een object een algemeen gangbare naam heeft zoals bijvoorbeeld bij een waterloop dan wordt deze gebruikt."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMNaamObject>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
   rdfs:range xsd:string .
@@ -73,14 +73,14 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcIdentificator> .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMObject.bestekPostNummer> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bv. in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek."@nl;
+  <http://purl.org/vocab/vann/usageNote> "Bevat de specifieke identificatie binnen een bestek van een post in de meetstaat. De notatie kan eender welke codering aannemen, bijvoorbeeld in de vorm van een nummer, id of tekst naargelang de notatie in het specifieke bestek."@nl;
   rdfs:comment "Een verwijzing naar een postnummer uit het specifieke bestek waar het object mee verband houdt."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMObject>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
   rdfs:range xsd:string .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMObject.datumOprichtingObject> a owl:DatatypeProperty;
-  rdfs:comment "De datum waarop het object op het terrein is beginnen bestaan, bv. de datum van aanleg."@nl;
+  rdfs:comment "De datum waarop het object op het terrein is beginnen bestaan, bijvoorbeeld de datum van aanleg."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMObject>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
   rdfs:range xsd:date .
@@ -134,7 +134,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMeter> .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#Bijlage.type> a owl:ObjectProperty;
-  <http://purl.org/vocab/vann/usageNote> "Klasse uit gebruik sinds versie 2.13.0-RC2"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Klasse uit gebruik sinds versie 2.13.0-RC2."@nl;
   rdfs:comment "De typering of categorie van de bijlage."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#Bijlage>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -195,7 +195,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range skos:Concept .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcAdres.huisnummer> a owl:DatatypeProperty;
-  rdfs:comment "Een nummer dat door de gemeente aan bv. een huis wordt toegekend."@nl;
+  rdfs:comment "Een nummer dat door de gemeente aan bijvoorbeeld een huis wordt toegekend."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcAdres>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
   rdfs:range xsd:string .
@@ -381,7 +381,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKilogram> .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcBeschermendeLaag.beschermlaag> a owl:ObjectProperty;
-  rdfs:comment "Type bescherming van de constructie of steun, bv. geschilderd of gegalvaniseerd."@nl;
+  rdfs:comment "Type bescherming van de constructie of steun, bijvoorbeeld geschilderd of gegalvaniseerd."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcBeschermendeLaag>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
   rdfs:range skos:Concept .
@@ -465,7 +465,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:boolean .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcBetonspecificaties.technischeFiche> a owl:ObjectProperty;
-  <http://purl.org/vocab/vann/usageNote> "Attribuut uit gebruik sinds versie 2.5.0-RC1"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Attribuut uit gebruik sinds versie 2.5.0-RC1."@nl;
   rdfs:comment "De technische fiche van het beton. Deze moet volgende eigenschappen bevatten: de norm waaraan het beton voldoet, de sterkteklasse, de duurzaamheid (bestaande uit het gebruiksdomein en de omgevingsklasse(n)), de consistentieklasse, de nominale grootste korrelafmeting,..."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcBetonspecificaties>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -478,7 +478,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcDocument> .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcBetonspecificaties.toeslagmiddelen> a owl:ObjectProperty;
-  rdfs:comment "Materialen die aan het beton worden toegevoegd om vb.: een beter geheel te maken, holle ruimten te vullen waardoor de sterkte toeneemt, ruimten met minder massa te creëren,... Dit kunnen er meerdere zijn."@nl;
+  rdfs:comment "Materialen die aan het beton worden toegevoegd om een beter geheel te maken, holle ruimten te vullen waardoor de sterkte toeneemt, ruimten met minder massa te creëren,... Dit kunnen er meerdere zijn."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcBetonspecificaties>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
   rdfs:range skos:Concept .
@@ -790,8 +790,15 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
   rdfs:range skos:Concept .
 
+<https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcToegangsprocedureBijlage.website> a owl:ObjectProperty;
+  <http://purl.org/vocab/vann/usageNote> "Zie http://xmlns.com/foaf/0.1/page."@nl;
+  rdfs:comment "Website URL die als bijlage bij de toegangsprocedure gevoegd kan worden."@nl;
+  rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcToegangsprocedureBijlage>;
+  rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
+  rdfs:range xsd:anyURI .
+
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcToegangsprocedureToegangstijden.opmerking> a owl:ObjectProperty;
-  rdfs:comment "Opmerking bij de toegangstijden van een object (bijv. kantooruren tussen 9 en 17u.)"@nl;
+  rdfs:comment "Opmerking bij de toegangstijden van een object (bijv. kantooruren tussen 9 en 17u.)."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcToegangsprocedureToegangstijden>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
   rdfs:range <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DteTekstblok> .
@@ -803,14 +810,14 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range skos:Concept .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DteIPv4Adres.waarde> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "Het formaat is een decimale notatie bv. 91.198.174.232"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Het formaat is een decimale notatie bijvoorbeeld 91.198.174.232."@nl;
   rdfs:comment "De string die het IPv4 adres representeert."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DteIPv4Adres>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
   rdfs:range xsd:string .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DteKleurRAL.waarde> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "De waarde moet voldoen aan volgende regex: [1-9]\\d{3}"@nl;
+  <http://purl.org/vocab/vann/usageNote> "De waarde moet voldoen aan volgende regex: [1-9]\\d{3}."@nl;
   rdfs:comment "Beschrijft een kleur volgens het RAL classificatiesysteem."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DteKleurRAL>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -877,7 +884,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range skos:Concept .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInAmpere.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"A\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"A\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in ampere."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInAmpere>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -890,7 +897,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInAmpereUur.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"Ah\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"Ah\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in ampere uur."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInAmpereUur>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -903,7 +910,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInBar.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"bar\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"bar\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in bar."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInBar>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -916,7 +923,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInCelsius.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"Cel\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"Cel\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in celsius."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInCelsius>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -929,7 +936,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInCentimeter.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"cm\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"cm\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in centimeter."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInCentimeter>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -942,7 +949,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInDecimaleGraden.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"deg\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"deg\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in decimale graden."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInDecimaleGraden>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -955,7 +962,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInEuro.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"{Euro}\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"{Euro}\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in Euro."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInEuro>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -968,7 +975,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInGigabyte.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"GBy\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"GBy\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in gigabyte."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInGigabyte>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -981,7 +988,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInHerz.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"s\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"s\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in hertz."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInHerz>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -994,7 +1001,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:nonNegativeInteger .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInInch.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"[in_i]\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"[in_i]\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in inch als internationale eenheid (eengemaakte Britse en Amerikaanse systeem)."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInInch>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1007,7 +1014,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInJaar.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"a\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"a\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in jaar."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInJaar>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1020,7 +1027,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:nonNegativeInteger .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKelvin.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"K\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"K\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in Kelvin."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKelvin>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1033,6 +1040,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKiloAmpere.standaardEenheid> a owl:DatatypeProperty;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"kA\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in kiloampère."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKiloAmpere>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1045,7 +1053,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKiloNewton.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"kN\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"kN\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in kiloNewton."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKiloNewton>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1058,7 +1066,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKiloNewtonPerMeter.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"kN/m\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"kN/m\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in kiloNewton per meter."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKiloNewtonPerMeter>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1071,7 +1079,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKiloNewtonPerVierkanteMeter.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"kN/m2\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"kN/m2\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in KiloNewton per vierkante meter."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKiloNewtonPerVierkanteMeter>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1084,7 +1092,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKiloVolt.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"kV\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"kV\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in kilovolt."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKiloVolt>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1097,7 +1105,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKiloVoltAmpere.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"kVA*\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"kVA*\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in kiloVoltAmpere."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKiloVoltAmpere>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1110,7 +1118,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKiloWatt.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"kW\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"kW\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in kilowatt."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKiloWatt>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1123,7 +1131,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKilogram.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"kg\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"kg\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in kilogram."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKilogram>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1136,7 +1144,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKilogramPerKubiekeMeter.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"kg/m3\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"kg/m3\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in kilogram per kubieke meter."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKilogramPerKubiekeMeter>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1149,6 +1157,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKilogramPerMeter.standaardEenheid> a owl:DatatypeProperty;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"kg/m\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in kilogram per lopende meter."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKilogramPerMeter>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1161,7 +1170,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKubiekeCentimeter.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"cm3\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"cm3\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in kubieke centimeter."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKubiekeCentimeter>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1174,7 +1183,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKubiekeCentimeterPerMeter.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"cm3/m\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"cm3/m\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in kubieke centimeter per meter."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKubiekeCentimeterPerMeter>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1187,7 +1196,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKubiekeMeter.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"m3\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"m3\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in kubieke meter."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKubiekeMeter>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1200,7 +1209,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKubiekeMeterPerSeconde.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"m3/s\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"m3/s\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in kubieke meter per seconde."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKubiekeMeterPerSeconde>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1213,7 +1222,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKubiekeMeterPerUur.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"m3\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"m3\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in kubieke meter."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInKubiekeMeterPerUur>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1226,7 +1235,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInLiter.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"L\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"L\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in liter."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInLiter>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1239,7 +1248,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInLiterPerMinuut.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"l/min\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"l/min\"^^cdt:ucumunit."@nl;
   rdfs:comment "De staandaard eenheid bij dit datatype is uitgedrukt in liter per minuut."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInLiterPerMinuut>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1252,7 +1261,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMaand.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"mo\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"mo\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in maand."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMaand>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1265,7 +1274,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:nonNegativeInteger .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMegaPascal.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"MPa\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"MPa\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in mega pascal."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMegaPascal>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1278,6 +1287,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMegahertz.standaardEenheid> a owl:DatatypeProperty;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"MHz\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in megahertz."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMegahertz>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1290,6 +1300,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMegajoule.standaardEenheid> a owl:DatatypeProperty;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"MJ\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in megajoule."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMegajoule>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1302,7 +1313,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMeter.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"m\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"m\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in meter."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMeter>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1315,8 +1326,8 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMeterPerSeconde.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"kg/m3\"^^cdt:ucumunit"@nl;
-  rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in in kg per kubieke meter"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"kg/m3\"^^cdt:ucumunit."@nl;
+  rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in in kg per kubieke meter."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMeterPerSeconde>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
   rdfs:range rdfs:Literal .
@@ -1328,7 +1339,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMeterTAW.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"m\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"m\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in meter."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMeterTAW>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1341,7 +1352,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMicrogramPerKilogram.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"µg/kg\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"µg/kg\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in µg/kg."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMicrogramPerKilogram>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1354,7 +1365,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMilliAmpere.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"mA\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"mA\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in milliAmpere."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMilliAmpere>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1367,7 +1378,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMillimeter.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"mm\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"mm\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in millimeter."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMillimeter>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1380,7 +1391,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMinuut.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"min\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"min\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in minuten."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInMinuut>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1393,7 +1404,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:nonNegativeInteger .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInOhm.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"Ohm\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"Ohm\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in ohm."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInOhm>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1406,7 +1417,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInProcent.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"%\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"%\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in procent."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInProcent>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1419,7 +1430,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInPromille.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in promille."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInPromille>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1432,7 +1443,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInRPM.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"rpm\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"rpm\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in rotaties per minuut."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInRPM>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1444,8 +1455,20 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
   rdfs:range xsd:decimal .
 
+<https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInRadialen.standaardEenheid> a owl:DatatypeProperty;
+  rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in radialen."@nl;
+  rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInRadialen>;
+  rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
+  rdfs:range rdfs:Literal .
+
+<https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInRadialen.waarde> a owl:ObjectProperty;
+  rdfs:comment "Bevat een getal die bij het datatype hoort."@nl;
+  rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInRadialen>;
+  rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
+  rdfs:range xsd:decimal .
+
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInSeconde.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"s\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"s\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in seconde."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInSeconde>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1458,7 +1481,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:nonNegativeInteger .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInTon.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"t\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"t\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in ton."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInTon>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1471,7 +1494,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInUur.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"h\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"h\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in uur."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInUur>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1484,7 +1507,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:nonNegativeInteger .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInVierkanteMeter.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"m2\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"m2\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in vierkante meter."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInVierkanteMeter>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1497,7 +1520,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInVierkanteMillimeter.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"mm4\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"mm2\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in vierkante milimeter."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInVierkanteMillimeter>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1510,7 +1533,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInVolt.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"V\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"V\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in Volt."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInVolt>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1523,7 +1546,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInVoltAmpere.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"VA\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"VA\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in VoltAmpere."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInVoltAmpere>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1536,7 +1559,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInWatt.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"W\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"W\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in Watt."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInWatt>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1549,7 +1572,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInkVARh.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"kVARh\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"kVARh\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in kVARh."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInkVARh>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1562,7 +1585,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInkWh.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"kWh\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"kWh\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in kiloWattUur."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInkWh>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1575,7 +1598,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
   rdfs:range xsd:decimal .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInmAh.standaardEenheid> a owl:DatatypeProperty;
-  <http://purl.org/vocab/vann/usageNote> "\"mAh\"^^cdt:ucumunit"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Eenheid \"mAh\"^^cdt:ucumunit."@nl;
   rdfs:comment "De standaard eenheid bij dit datatype is uitgedrukt in milliampere per uur."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInmAh>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
@@ -1589,7 +1612,7 @@ schemas:OpeningHoursSpecification a rdfs:Class;
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#NaampadObject.naampad> a owl:DatatypeProperty;
   <http://purl.org/vocab/vann/usageNote> "Dient consistent te zijn met de naam."@nl;
-  rdfs:comment "Een set van objecten (bv. collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra)."@nl;
+  rdfs:comment "Een set van objecten (bijvoorbeeld collecties) die aanduiden waar het object zich bevindt in de objectenboom (EM-Infra)."@nl;
   rdfs:domain <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#NaampadObject>;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
   rdfs:range xsd:string .
@@ -1722,39 +1745,38 @@ dc:Agent\.contactinfo a rdf:Property;
 dc:Agent\.naam a rdf:Property;
   rdfs:label "naam"@nl .
 
-schema:email a rdf:Property;
-  rdfs:label "email"@nl .
-
-schema:faxNumber a rdf:Property;
-  rdfs:label "fax"@nl .
-
-schema:hoursAvailable a rdf:Property;
-  rdfs:label "beschikbaarheid"@nl .
-
-schema:telephone a rdf:Property;
-  rdfs:label "telefoon"@nl .
-
-<http://www.w3.org/ns/locn#address> a rdf:Property;
+schemas:ContactPoint\.adres a rdf:Property;
   rdfs:label "adres"@nl .
 
-foaf:name a rdf:Property;
+schemas:ContactPoint\.beschikbaarheid a rdf:Property;
+  rdfs:label "beschikbaarheid"@nl .
+
+schemas:ContactPoint\.contactnaam a rdf:Property;
   rdfs:label "contactnaam"@nl .
 
-foaf:page a rdf:Property;
-  rdfs:label "website URL"@nl,
-    "website"@nl .
+schemas:ContactPoint\.email a rdf:Property;
+  rdfs:label "email"@nl .
+
+schemas:ContactPoint\.fax a rdf:Property;
+  rdfs:label "fax"@nl .
 
 schemas:ContactPoint\.opmerkingen a rdf:Property;
   rdfs:label "opmerkingen"@nl .
 
-schemas:closes a rdf:Property;
+schemas:ContactPoint\.telefoon a rdf:Property;
+  rdfs:label "telefoon"@nl .
+
+schemas:ContactPoint\.website a rdf:Property;
+  rdfs:label "website"@nl .
+
+schemas:OpeningHoursSpecification\.openingstijd a rdf:Property;
+  rdfs:label "openingstijd"@nl .
+
+schemas:OpeningHoursSpecification\.sluitingstijd a rdf:Property;
   rdfs:label "sluitingstijd"@nl .
 
-schemas:dayOfWeek a rdf:Property;
+schemas:OpeningHoursSpecification\.weekdag a rdf:Property;
   rdfs:label "weekdag"@nl .
-
-schemas:opens a rdf:Property;
-  rdfs:label "openingstijd"@nl .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#ActivityComplex> a owl:Class;
   <http://purl.org/vocab/vann/usageNote> "Gebruik dit type enkel voor aanlevering voor AKELA indien geen specifieke types aanwezig zijn in OTL."@nl;
@@ -1763,7 +1785,7 @@ schemas:opens a rdf:Property;
   rdfs:subClassOf <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMNaamObject> .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#Bijlage> a owl:Class;
-  <http://purl.org/vocab/vann/usageNote> "Klasse uit gebruik sinds versie 2.13.0-RC2"@nl;
+  <http://purl.org/vocab/vann/usageNote> "Klasse uit gebruik sinds versie 2.13.0-RC2."@nl;
   rdfs:comment "Een bestand (document,afbeelding,...) dat behoort tot 1 of meerdere assets."@nl;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
   rdfs:subClassOf <https://wegenenverkeer-test.data.vlaanderen.be/ns/abstracten#AbstracteAanvullendeGeometrie> .
@@ -1844,7 +1866,7 @@ schemas:opens a rdf:Property;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement> .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcTechnischDocument> a owl:Class;
-  rdfs:comment "Complex datatype om een of meerdere technische documenten aan te koppelen aan de assets"@nl;
+  rdfs:comment "Complex datatype om een of meerdere technische documenten aan te koppelen aan de assets."@nl;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement> .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtuDwarsafmetingen> a owl:Class;
@@ -2001,6 +2023,10 @@ schemas:opens a rdf:Property;
   rdfs:comment "Een kwantitatieve waarde die een getal in rotaties per minuut uitdrukt."@nl;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement> .
 
+<https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInRadialen> a owl:Class;
+  rdfs:comment "Een kwantitatieve waarde dat een getal uitdrukt in radialen."@nl;
+  rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement> .
+
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#KwantWrdInTon> a owl:Class;
   rdfs:comment "Een kwantitatieve waarde die een getal in ton uitdrukt."@nl;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement> .
@@ -2059,7 +2085,7 @@ schemas:opens a rdf:Property;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement> .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcKwaliteitscertifcaat> a owl:Class;
-  rdfs:comment "Complex datatype voor een rapport waarin vastgelegd wordt dat een apparaat of installatie voldoet aan vooropgestelde kwaliteitseisen. Kan vereist zijn voor de tegenstelbaarheid van het gebruik van het toestel of de installatie in kwestie"@nl;
+  rdfs:comment "Complex datatype voor een rapport waarin vastgelegd wordt dat een apparaat of installatie voldoet aan vooropgestelde kwaliteitseisen. Kan vereist zijn voor de tegenstelbaarheid van het gebruik van het toestel of de installatie in kwestie."@nl;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement> .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcTijdsduur> a owl:Class;
@@ -2127,10 +2153,6 @@ schemas:opens a rdf:Property;
   rdfs:comment "Complex datatype voor een rechtspersoon."@nl;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement> .
 
-<https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcToegangsprocedureBijlage> a owl:Class;
-  rdfs:comment "Complex datatype dat informatie omtrent een bijlage voor een toegangsprocedure specifieert."@nl;
-  rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement> .
-
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DteTekstblok> a owl:Class;
   rdfs:comment "Een tekst welke uit meerdere zinnen bestaat, en ook regeleindes kan bevatten. Een tekstblok bevat maximaal 65.000 karakters."@nl;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement> .
@@ -2152,6 +2174,7 @@ schemas:opens a rdf:Property;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement> .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMDBStatus> a owl:Class;
+  <http://purl.org/vocab/vann/usageNote> "Gebruik false om een foutieve of dubbele registratie zacht te verwijderen. Leg de fysieke verwijdering van een correct geregistreerd asset vast via AIM-toestand en behoud isActief op true."@nl;
   rdfs:comment "Voegt een attribuut toe aan de subklasse dat aangeeft of de asset zichtbaar is in de databank of (zacht) verwijderd is."@nl;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement> .
 
@@ -2163,13 +2186,17 @@ schemas:opens a rdf:Property;
   rdfs:comment "Complex datatype om de eigenschappen van hout te bundelen."@nl;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement> .
 
+<https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#DtcToegangsprocedureBijlage> a owl:Class;
+  rdfs:comment "Complex datatype dat informatie omtrent een bijlage voor een toegangsprocedure specifieert."@nl;
+  rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement> .
+
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#Derdenobject> a owl:Class;
   <http://purl.org/vocab/vann/usageNote> "Een Derdenobject mag enkel gebruikt worden om objecten aan te duiden die niet in beheer zijn van AWV en waarvan het type niet gekend is of aangeleverd."@nl;
   rdfs:comment "Object niet in eigendom van de assetbeheerder dat zonder verdere typering bewaard wordt om relaties met getypeerde assets te kunnen beheren."@nl;
   rdfs:isDefinedBy <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement>;
   rdfs:subClassOf <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMVersie>,
-    <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMToestand>,
-    <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMDBStatus> .
+    <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMDBStatus>,
+    <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#AIMToestand> .
 
 <https://wegenenverkeer-test.data.vlaanderen.be/ns/implementatieelement#RelatieObject> a owl:Class;
   rdfs:comment "Abstracte die de relaties voorziet van gemeenschappelijk eigenschappen."@nl;
@@ -3510,17 +3537,17 @@ schemas:opens a rdf:Property;
     schemas:ContactPoint,
     schemas:DayOfWeek,
     schemas:OpeningHoursSpecification,
-    schemas:opens,
-    schemas:dayOfWeek,
-    schemas:closes,
+    schemas:OpeningHoursSpecification\.weekdag,
+    schemas:OpeningHoursSpecification\.sluitingstijd,
+    schemas:OpeningHoursSpecification\.openingstijd,
+    schemas:ContactPoint\.website,
+    schemas:ContactPoint\.telefoon,
     schemas:ContactPoint\.opmerkingen,
-    foaf:page,
-    foaf:name,
-    <http://www.w3.org/ns/locn#address>,
-    schema:telephone,
-    schema:hoursAvailable,
-    schema:faxNumber,
-    schema:email,
+    schemas:ContactPoint\.fax,
+    schemas:ContactPoint\.email,
+    schemas:ContactPoint\.contactnaam,
+    schemas:ContactPoint\.beschikbaarheid,
+    schemas:ContactPoint\.adres,
     dc:Agent\.naam,
     dc:Agent\.contactinfo,
     dc:Agent\.agentId;
